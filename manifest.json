@@ -1,7 +1,7 @@
 {
   "id": "folio-workbench",
   "name": "Folio Workbench",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "minAppVersion": "1.16.2",
   "description": "Navigate folders, preview documents, and organize your home, research, and writing workspace.",
   "author": "Chen & Heng",

@@ -35,7 +35,7 @@ The build produces main.js, manifest.json, and styles.css in dist/.
 
 The main plugin works on desktop and mobile with no companion installed. The extension uses a versioned vault-local event interface, stores no separate personal settings and adds no commands or views. Its Electron and Node APIs are confined to its desktop-only build. During sync, use Obsidian's normal per-device community-plugin controls; simply storing the extension files on mobile does not load the desktop-only extension.
 
-Supported host: Obsidian 1.16.2 or later. Existing private 1.9.0 users should retain their data.json and plugin ID when moving to this community edition, and use a deliberate update rather than assume a same-version automatic upgrade.
+Supported host: Obsidian 1.16.2 or later. Existing private 1.9.0 users should retain their data.json and plugin ID when moving to this community edition, and update to the community release (1.9.1 or later). Back up the existing plugin folder before updating.
 ## License
 
 MIT. See [LICENSE](LICENSE).
